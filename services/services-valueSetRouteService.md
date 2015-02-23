@@ -1,0 +1,108 @@
+# baasicValueSetRouteService
+
+
+
+
+
+* * *
+
+### baasicValueSetRouteService.find() 
+
+Parses find value set route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+
+
+**Example**:
+```js
+baasicValueSetRouteService.find.expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicValueSetRouteService.get() 
+
+Parses get value set route which must be expanded with the name of the previously created value set resource in the system.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.get.expand({setName: "setName"});               
+```
+
+
+### baasicValueSetRouteService.create() 
+
+Parses create value set route; this URI template does not expose any additional options.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.create.expand({});              
+```
+
+
+### baasicValueSetRouteService.parse() 
+
+Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [github](https://github.com/Baasic/uritemplate-js) page.
+
+
+**Example**:
+```js
+uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+```
+
+
+### baasicValueSetRouteService.items.find() 
+
+Parses find value set items route which can be expanded with additional options. Supported items are:- `setName` - Value set name.- `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.find.expand({searchQuery: "searchTerm"});               
+```
+
+
+### baasicValueSetRouteService.items.get() 
+
+Parses get route which must be expanded with the following items:- `setName` - Value set name.- `id˙ - Value set item id.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.get.expand({setName: "setName", id: "itemId"});               
+```
+
+
+### baasicValueSetRouteService.items.create() 
+
+Parses create value set item route; the URI template should be expanded with the value set name.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.create.expand({});              
+```
+
+
+### baasicValueSetRouteService.items.parse() 
+
+Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/rfc6570) specifications. For more information please visit the project [github](https://github.com/Baasic/uritemplate-js) page.
+
+
+**Example**:
+```js
+uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+```
+
+
+
+* * *
+
+*(c) 2015 Mono-Software*
+
+**Author:** Mono-Software
+
+**License:** MIT 
+
+**Overview:** Value set route service.
+
+
