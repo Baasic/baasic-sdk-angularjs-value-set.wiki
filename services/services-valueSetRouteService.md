@@ -24,7 +24,7 @@ Parses get value set route which must be expanded with the name of the previousl
 
 **Example**:
 ```js
-baasicKeyValueRouteService.get.expand({setName: "setName"});               
+baasicValueSetRouteService.get.expand({setName: "setName"});               
 ```
 
 
@@ -35,7 +35,7 @@ Parses create value set route; this URI template does not expose any additional 
 
 **Example**:
 ```js
-baasicKeyValueRouteService.create.expand({});              
+baasicValueSetRouteService.create.expand({});              
 ```
 
 
@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 
@@ -57,7 +57,7 @@ Parses find value set items route which can be expanded with additional options.
 
 **Example**:
 ```js
-baasicKeyValueRouteService.find.expand({searchQuery: "searchTerm"});               
+baasicValueSetRouteService.find.expand({searchQuery: "searchTerm"});               
 ```
 
 
@@ -68,7 +68,7 @@ Parses get route which must be expanded with the following items:- `setName` - 
 
 **Example**:
 ```js
-baasicKeyValueRouteService.get.expand({setName: "setName", id: "itemId"});               
+baasicValueSetRouteService.get.expand({setName: "setName", id: "itemId"});               
 ```
 
 
@@ -79,7 +79,7 @@ Parses create value set item route; the URI template should be expanded with the
 
 **Example**:
 ```js
-baasicKeyValueRouteService.create.expand({});              
+baasicValueSetRouteService.create.expand({});              
 ```
 
 
@@ -90,7 +90,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 
