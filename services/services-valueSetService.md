@@ -1,6 +1,6 @@
 # baasicValueSetService
 
-
+Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST routes.
 
 
 
@@ -210,7 +210,4 @@ baasicValueSetService.items.remove(existingResource)
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Value set service.
-
 

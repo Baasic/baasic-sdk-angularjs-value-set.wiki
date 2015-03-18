@@ -1,7 +1,7 @@
 **Baasic Value Set Navigation**
 
+ * [Home](home)
  * [baasicValueSet.moduleDefinition](baasicValueSet.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * services
 
