@@ -12,7 +12,7 @@ Baasic AngularJS Value-Set services and their functions can be found bellow. For
 
 ##### baasicValueSetService
 
-Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST routes.
+Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST API.
 
 * `get` - Gets a single value-set set by Id
 * `find` - Finds value-set sets by given criteria
