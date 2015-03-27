@@ -1,14 +1,15 @@
 ## SDK Documentation
-* [Baasic App. Settings SDK Documentation](#tba)
-* [Baasic Articles SDK Documentation](#tba)
-* [Baasic Core SDK Documentation](#tba)
-* [Baasic Key Value SDK Documentation](#tba)
-* [Baasic Membership SDK Documentation](#tba)
-* [Baasic Security SDK Documentation](#tba)
+* [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
+* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
+* [Baasic Core SDK Documentation](../../../baasic-sdk-angularjs-core/wiki)
+* [Baasic Dynamic Resource SDK Documentation](../../../baasic-sdk-angularjs-dynamic-resource/wiki)
+* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
+* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 
 ## Value-Set Module
 
-Baasic AngularJS Value-Set services and their functions can be found bellow. For further details please check the [API documentation](#tba)
+Baasic AngularJS Value-Set services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
 ##### baasicValueSetService
 
@@ -56,7 +57,7 @@ var uri = params["model"].links('delete').href;
 
 ##### baasicValueSetRouteService
 
-Baasic Value-Set Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](https://github.com/Baasic/uritemplate-js) by providing it with an object that contains URI parameters. `baasicValueSetService` uses `baasicValueSetRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicValueSetRouteService` by convention uses the same function names as `baasicValueSetService`.
+Baasic Value-Set Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasicValueSetService` uses `baasicValueSetRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicValueSetRouteService` by convention uses the same function names as `baasicValueSetService`.
 
 Here is a list of all the `baasicValueSetRouteService` functions:
 
