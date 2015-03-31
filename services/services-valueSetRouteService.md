@@ -13,7 +13,7 @@ Parses find value set route which can be expanded with additional options. Suppo
 
 **Example**:
 ```js
-baasicValueSetRouteService.find.expand({searchQuery: "searchTerm"});               
+baasicValueSetRouteService.find.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses get value set route which must be expanded with the name of the previousl
 
 **Example**:
 ```js
-baasicValueSetRouteService.get.expand({setName: "setName"});               
+baasicValueSetRouteService.get.expand({setName: "<value-set-name>"});               
 ```
 
 
@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 
@@ -57,7 +57,7 @@ Parses find value set items route which can be expanded with additional options.
 
 **Example**:
 ```js
-baasicValueSetRouteService.find.expand({searchQuery: "searchTerm"});               
+baasicValueSetRouteService.find.expand({searchQuery: "<search-phrase>"});               
 ```
 
 
@@ -68,7 +68,7 @@ Parses get route which must be expanded with the following items:- `setName` - 
 
 **Example**:
 ```js
-baasicValueSetRouteService.get.expand({setName: "setName", id: "itemId"});               
+baasicValueSetRouteService.get.expand({setName: "<value-set-name>", id: "<value-set-item-id>"});               
 ```
 
 
@@ -90,7 +90,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
 ```
 
 
