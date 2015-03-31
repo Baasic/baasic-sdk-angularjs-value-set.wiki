@@ -11,22 +11,9 @@ Baasic AngularJS Value-Set services and their functions can be found bellow. For
 * [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 
-#### baasicValueSetService
+### baasicValueSetService
 
 Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST API.
-
-* `get` - Gets a single value-set set by Id
-* `find` - Finds value-set sets by given criteria
-* `create` - Creates a new value-set set
-* `update` - Updates a value-set set
-* `remove` - Deletes a value-set set
-* `routeService` - Provides direct access to `baasicValueSetRouteService`
-* `item.*` - Contains value-set item functions:
- * `get` - Gets a single value-set item by Id
- * `find` - Finds value-set items by given criteria
- * `create` - Creates a new value-set item
- * `update` - Updates a value-set item
- * `remove` - Deletes a value-set item
 
 Here are a few examples on how to use the `baasicValueSetService`:
 
@@ -39,7 +26,7 @@ baasicValueSetService.get(id)
 ```
 
 ```javascript
-var options = { searchQuery: "myQuery", page: 4, rpp: 3 };
+var options = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
 baasicValueSetService.find(options)
     .success(function(data) {
         // data variable contains a collection of value-set "set" objects that match the filtering parameters
@@ -55,20 +42,19 @@ var uri = params["model"].links('delete').href;
 // the uri would yield "/value-sets/4MKkskdd1213mmkk"
 ```
 
-#### baasicValueSetRouteService
+For more information please visit [valueSetService](services-valueSetService) documentation.
+
+### baasicValueSetRouteService
 
 Baasic Value-Set Route Service provides Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasicValueSetService` uses `baasicValueSetRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicValueSetRouteService` by convention uses the same function names as `baasicValueSetService`.
 
-Here is a list of all the `baasicValueSetRouteService` functions:
-
-* `get`, `find`, `create`
-* `item.*` - `get`, `find`, `create`
-* `parse` - Provides direct access to the `uriTemplateService`
 
 URI templates can be expanded manually like this:
 
 ```javascript
-var params = { searchQuery: "myQuery", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
 baasicValueSetRouteService.find.expand(params); 
 // this will yield "/value-sets/?searchQuery=<search-phrase>&page=4&rpp=3"
 ```
+
+For more information please visit [valueSetRouteService](services-valueSetRouteService) documentation.

@@ -63,7 +63,7 @@ baasicValueSetRouteService.find.expand({searchQuery: "<search-phrase>"});
 
 ### baasicValueSetRouteService.items.get() 
 
-Parses get route which must be expanded with the following items:- `setName` - Value set name.- `id˙ - Value set item id.
+Parses get route which must be expanded with the following items:- `setName` - Value set name.- `id` - Value set item id.
 
 
 **Example**:
@@ -97,9 +97,9 @@ baasicValueSetRouteService.parse("route/{?embed,fields,options}").expand({embed:
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 
