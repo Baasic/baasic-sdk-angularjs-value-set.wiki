@@ -1,6 +1,6 @@
 # baasicValueSetService
 
-Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST routes.
+Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST routes. In order to obtain a needed routes `baasicValueSetService` uses `baasicValueSetRouteService`.
 
 
 
@@ -80,7 +80,7 @@ baasicValueSetService.create({
 
 ### baasicValueSetService.update() 
 
-Returns a promise that is resolved once the update value set action has been performed, this action updates a value set resource. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `update` route can be obtained from value set resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the update value set action has been performed, this action updates a value set resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicValueSetService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(valueSet);
 var uri = params['model'].links('put').href;
@@ -103,7 +103,7 @@ baasicValueSetService.update(valueSet)
 
 ### baasicValueSetService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action deletes a value set resource if the action is completed successfully. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `remove` route can be obtained from value set resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the remove action has been performed. This action deletes a value set resource if the action is completed successfully. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicValueSetService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(valueSet);
 var uri = params['model'].links('delete').href;
@@ -186,7 +186,7 @@ baasicValueSetService.items.create({
 
 ### baasicValueSetService.items.update() 
 
-Returns a promise that is resolved once the update value set item action has been performed, this action updates a value set item resource. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `update` route can be obtained from value set item resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the update value set item action has been performed, this action updates a value set item resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicValueSetService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(valueSetItem);
 var uri = params['model'].links('put').href;
@@ -209,7 +209,7 @@ baasicValueSetService.items.update(valueSetItem)
 
 ### baasicValueSetService.items.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action deletes a value set item if the action is completed successfully. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `remove` route can be obtained from value set item resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the remove action has been performed. This action deletes a value set item if the action is completed successfully. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicValueSetService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(valueSetItem);
 var uri = params['model'].links('delete').href;
@@ -232,7 +232,9 @@ baasicValueSetService.items.remove(valueSetItem)
 
 * * *
 
-
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
