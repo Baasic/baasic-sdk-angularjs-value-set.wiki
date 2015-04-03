@@ -27,9 +27,9 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicValueSetService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "<name>",
-  orderDirection : "<desc>",
-  search : "<search-phrase>"
+  orderBy : '<name>',
+  orderDirection : '<asc|desc>',
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -47,7 +47,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicValueSetService.get("<value-set-name>")
+baasicValueSetService.get('<value-set-name>')
 .success(function (data) {
   // perform success action here
 })
@@ -65,9 +65,9 @@ Returns a promise that is resolved once the create value set action has been per
 **Example**:
 ```js
 baasicValueSetService.create({
-   name: "<value-set-name>",
-   description: "<description>",
-   values: [{value: "<value>"}]
+   name: '<value-set-name>',
+   description: '<description>',
+   values: [{value: '<value>'}]
 })
 .success(function (data) {
   // perform success action here
@@ -82,16 +82,16 @@ baasicValueSetService.create({
 
 Returns a promise that is resolved once the update value set action has been performed, this action updates a value set resource. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `update` route can be obtained from value set resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(valueSetObject);
-var uri = params["model"].links('put').href;
+var params = baasicApiService.removeParams(valueSet);
+var uri = params['model'].links('put').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.name = "<new-name>";
-baasicValueSetService.update(existingResource)
+valueSet.name = '<new-name>';
+baasicValueSetService.update(valueSet)
 .success(function (data) {
   // perform success action here
 })
@@ -105,15 +105,15 @@ baasicValueSetService.update(existingResource)
 
 Returns a promise that is resolved once the remove action has been performed. This action deletes a value set resource if the action is completed successfully. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `remove` route can be obtained from value set resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(valueSetObject);
-var uri = params["model"].links('delete').href;
+var params = baasicApiService.removeParams(valueSet);
+var uri = params['model'].links('delete').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicValueSetService.remove(existingResource)
+baasicValueSetService.remove(valueSet)
 .success(function (data) {
   // perform success action here
 })
@@ -131,12 +131,12 @@ Returns a promise that is resolved once the find action has been performed. Succ
 **Example**:
 ```js
 baasicValueSetService.items.find({
-  setName: "<value-set-name>",
+  setName: '<value-set-name>',
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "<value>",
-  orderDirection : "<desc>",
-  search : "<search-phrase>"
+  orderBy : '<value>',
+  orderDirection : '<asc|desc>',
+  search : '<search-phrase>'
 })
 .success(function (collection) {
   // perform success action here
@@ -154,7 +154,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicValueSetService.items.get("<value-set-name>", "<set-item-id>")
+baasicValueSetService.items.get('<value-set-name>', '<set-item-id>')
 .success(function (data) {
   // perform success action here
 })
@@ -172,8 +172,8 @@ Returns a promise that is resolved once the create value set item action has bee
 **Example**:
 ```js
 baasicValueSetService.items.create({
-   setId: "<value-set-id>",
-   value: "<value>"
+   setId: '<value-set-id>',
+   value: '<value>'
 })
 .success(function (data) {
   // perform success action here
@@ -188,16 +188,16 @@ baasicValueSetService.items.create({
 
 Returns a promise that is resolved once the update value set item action has been performed, this action updates a value set item resource. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `update` route can be obtained from value set item resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(valueSetItemObject);
-var uri = params["model"].links('put').href;
+var params = baasicApiService.removeParams(valueSetItem);
+var uri = params['model'].links('put').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.value = "<new-value>";
-baasicValueSetService.items.update(existingResource)
+valueSetItem.value = '<new-value>';
+baasicValueSetService.items.update(valueSetItem)
 .success(function (data) {
   // perform success action here
 })
@@ -211,15 +211,15 @@ baasicValueSetService.items.update(existingResource)
 
 Returns a promise that is resolved once the remove action has been performed. This action deletes a value set item if the action is completed successfully. This function doesn't use `baasicValueSetRouteService` for obtaining route templates, however `remove` route can be obtained from value set item resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(valueSetItemObject);
-var uri = params["model"].links('delete').href;
+var params = baasicApiService.removeParams(valueSetItem);
+var uri = params['model'].links('delete').href;
 ```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicValueSetService.items.remove(existingResource)
+baasicValueSetService.items.remove(valueSetItem)
 .success(function (data) {
   // perform success action here
 })
@@ -231,6 +231,8 @@ baasicValueSetService.items.remove(existingResource)
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 
