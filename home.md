@@ -26,7 +26,7 @@ baasicValueSetService.get(id)
 ```
 
 ```javascript
-var options = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
+var options = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
 baasicValueSetService.find(options)
     .success(function(data) {
         // data variable contains a collection of value-set "set" objects that match the filtering parameters
@@ -52,9 +52,9 @@ Baasic Value-Set Route Service provides Baasic route templates which can then be
 URI templates can be expanded manually like this:
 
 ```javascript
-var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 1, rpp: 10 };
 baasicValueSetRouteService.find.expand(params); 
-// this will yield "/value-sets/?searchQuery=<search-phrase>&page=4&rpp=3"
+// this will yield "/value-sets/?searchQuery=<search-phrase>&page=1&rpp=10"
 ```
 
 For more information please visit [valueSetRouteService](services-valueSetRouteService) documentation.
