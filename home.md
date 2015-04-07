@@ -1,6 +1,6 @@
 ## Value-Set Module
 
-Baasic AngularJS Value-Set services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+Baasic AngularJS Value Set services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
 ### SDK Documentation
 * [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
@@ -13,6 +13,6 @@ Baasic AngularJS Value-Set services and their functions can be found bellow. For
 
 ### baasicValueSetService
 
-Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST API.
+Baasic Value Set Service provides an easy way to consume Baasic Value Set REST API.
 
 For more information please visit [valueSetService](services-valueSetService) documentation.
