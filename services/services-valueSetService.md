@@ -215,8 +215,6 @@ var params = baasicApiService.removeParams(valueSetItem);
 var uri = params['model'].links('delete').href;
 ```
 
-Deprecated: true
-
 
 **Example**:
 ```js
@@ -233,6 +231,10 @@ baasicValueSetService.items.remove(valueSetItem)
 
 
 * * *
+
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
