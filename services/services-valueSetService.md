@@ -1,21 +1,10 @@
 # baasicValueSetService
 
-Baasic Value-Set Service provides an easy way to consume Baasic Value-Set REST routes. In order to obtain a needed routes `baasicValueSetService` uses `baasicValueSetRouteService`.
+Baasic Value Set Service provides an easy way to consume Baasic Value Set REST end-points. In order to obtain a needed routes `baasicValueSetService` uses `baasicValueSetRouteService`.
 
 
 
 * * *
-
-### baasicValueSetService.routeService() 
-
-Provides direct access to `baasicValueSetRouteService`.
-
-
-**Example**:
-```js
-baasicValueSetService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicValueSetService.find() 
 
@@ -27,7 +16,7 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicValueSetService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<name>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -123,6 +112,17 @@ baasicValueSetService.remove(valueSet)
 ```
 
 
+### baasicValueSetService.routeService() 
+
+Provides direct access to `baasicValueSetRouteService`.
+
+
+**Example**:
+```js
+baasicValueSetService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicValueSetService.items.find() 
 
 Returns a promise that is resolved once the find action has been performed. Success response returns a list of value set resources matching given criteria.
@@ -134,7 +134,7 @@ baasicValueSetService.items.find({
   setName: '<value-set-name>',
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<value>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -233,7 +233,7 @@ baasicValueSetService.items.remove(valueSetItem)
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
  - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
