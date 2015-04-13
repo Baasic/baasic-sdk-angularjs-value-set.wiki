@@ -125,7 +125,7 @@ baasicValueSetService.routeService.get.expand(expandObject);
 
 ### baasicValueSetService.items.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of value set resources matching given criteria.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of value set item resources matching given criteria.
 
 
 **Example**:
