@@ -10,7 +10,10 @@ Baasic AngularJS Value Set services and their functions can be found below. For 
 * [Baasic Files SDK Documentation](../../baasic-sdk-angularjs-files/wiki)
 * [Baasic Key Value SDK Documentation](../../baasic-sdk-angularjs-key-value/wiki)
 * [Baasic Membership SDK Documentation](../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Metering SDK Documentation](../../baasic-sdk-angularjs-metering/wiki)
+* [Baasic Notifications SDK Documentation](../../baasic-sdk-angularjs-notifications/wiki)
 * [Baasic Security SDK Documentation](../../baasic-sdk-angularjs-security/wiki)
+* [Baasic Templating SDK Documentation](../../baasic-sdk-angularjs-templating/wiki)
 * [Baasic User Profile SDK Documentation](../../baasic-sdk-angularjs-user-profile/wiki)
 
 ### baasicValueSetService
